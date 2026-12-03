@@ -19,11 +19,20 @@ formatters and relevant checks, review the diff, scan changed files for
 secrets, and document limitations. Do not mark a roadmap item complete until
 implementation, tests, review, and owner approval have each been verified.
 
-## Local checks
+## Development environment and local checks
+
+Use Go 1.22 or newer, Rust stable with Cargo, and Make. The current Go module
+and Rust workspace have no external dependencies. Run the complete local
+validation set from the repository root:
 
 ```sh
-gofmt -w ./cmd ./internal
-go test ./...
-cargo fmt --all -- --check
-cargo test --workspace --locked
+make check
 ```
+
+`make check` checks Go formatting and Rust formatting, runs Go vet and Rust
+Clippy with warnings denied, runs both test suites, and builds both
+workspaces. To run one stage, use `make format-check`, `make lint`, `make test`,
+or `make build`. `make format` applies the Go and Rust formatters.
+
+Run these checks before proposing a change. Do not treat a successful build or
+empty Rust test suite as evidence that unimplemented security features work.

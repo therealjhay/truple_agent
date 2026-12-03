@@ -21,12 +21,21 @@ known limitations, and staged development plan.
 
 ## Development
 
-Requirements: Go 1.22 or newer and Rust stable with Cargo.
+Requirements: Go 1.22 or newer, Rust stable with Cargo, and Make.
 
 ```sh
-go test ./...
+make check
+```
+
+`make check` runs formatting checks, Go vet and Rust Clippy, both test suites,
+and builds both workspaces. Individual targets (`make format`, `make
+format-check`, `make lint`, `make test`, and `make build`) are also available.
+`make format` modifies source files; the other targets do not.
+
+To run the current CLI directly:
+
+```sh
 go run ./cmd/truple version
-cargo test --workspace --locked
 ```
 
 The Go CLI currently supports:
@@ -38,6 +47,8 @@ truple help
 
 All scanning and verification commands in the roadmap are planned, not
 available. No third-party Go or Rust dependencies are currently required.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the development checks and toolchain
+details.
 
 ## Governance
 

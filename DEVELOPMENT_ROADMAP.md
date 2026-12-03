@@ -28,8 +28,8 @@ approval separately.
 | 005 | Define initial threat model | Enumerate assets, trust boundaries, threats, controls; `THREAT_MODEL.md` | Review threats and ensure controls are identified as planned | In progress / not started / pending |
 | 006 | Initialize Go module | Add Go module and command layout; `go.mod`, `cmd/` | `go test ./...`, `go vet ./...` | In progress / not started / pending |
 | 007 | Initialize Rust workspace | Add Cargo workspace and engine crate; `Cargo.toml`, `crates/` | `cargo test --workspace --locked` | In progress / not started / pending |
-| 008 | Configure development environment | Document toolchain and reproducible local checks; `CONTRIBUTING.md` | Run documented checks from a clean checkout | Planned / not started / pending |
-| 009 | Add formatting and lint configuration | Set project format/lint policy and CI checks; root config, `.github/workflows/` | Verify Go and Rust format/lint commands | Planned / not started / pending |
+| 008 | Configure development environment | Document toolchain and reproducible local checks; `CONTRIBUTING.md`, `Makefile` | Run documented checks from a clean checkout | In progress / not started / pending |
+| 009 | Add formatting and lint configuration | Set project format/lint policy and checks; `Makefile` | Verify Go and Rust format/lint commands | In progress / not started / pending |
 | 010 | Add automated test infrastructure | Add focused Go and Rust test conventions; source/test files | Run tests for both workspaces | In progress / not started / pending |
 
 ## Milestone 2 — Go core and CLI (011–020)
