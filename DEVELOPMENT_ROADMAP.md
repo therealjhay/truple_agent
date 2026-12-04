@@ -37,7 +37,7 @@ approval separately.
 | # | Proposed commit subject | Improvement; planned files | Required tests/checks | Implementation / review / owner |
 |---|---|---|---|---|
 | 011 | Add Go application entry point | Start executable; `cmd/truple/main.go` | CLI startup and exit-code tests | In progress / not started / pending |
-| 012 | Implement configuration management | Parse, validate, and safely default local config; `internal/config/` | Valid, malformed, missing, and permission tests | Planned / not started / pending |
+| 012 | Implement configuration management | Parse, validate, and safely default local config; `internal/config/` | Valid, malformed, missing, and size-limit tests | In progress / not started / pending |
 | 013 | Implement structured logging | Add redacted structured logs; `internal/logging/` | Verify fields and secret redaction | Planned / not started / pending |
 | 014 | Implement command-line argument parsing | Define validated command/flag parsing; `internal/cli/` | Valid, invalid, conflicting flag tests | In progress / not started / pending |
 | 015 | Implement version command | Report build version and provenance; `internal/cli/` | Version output and build metadata tests | In progress / not started / pending |

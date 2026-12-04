@@ -18,6 +18,9 @@ assessment.
 See [ARCHITECTURE.md](ARCHITECTURE.md), [THREAT_MODEL.md](THREAT_MODEL.md), and
 [DEVELOPMENT_ROADMAP.md](DEVELOPMENT_ROADMAP.md) for the intended design,
 known limitations, and staged development plan.
+The initial configuration loader and its limitations are described in
+[docs/CONFIGURATION.md](docs/CONFIGURATION.md); configuration is not yet
+connected to the CLI.
 
 ## Development
 
